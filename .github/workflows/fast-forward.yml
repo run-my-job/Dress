@@ -14,9 +14,9 @@ on:
     types: [created, edited]
 jobs:
   fast-forward:
-    if: ${{ contains(github.event.comment.body, '/fast-forward')
-            && github.event.issue.pull_request }}
-    runs-on: ubuntu-latest
+    if: ${{ contains(github.event.comment.body, '/fast-forward') && 
+      github.event.issue.pull_request }}
+    runs-on: puzl-ubuntu-latest
     permissions:
       contents: write
       pull-requests: write
